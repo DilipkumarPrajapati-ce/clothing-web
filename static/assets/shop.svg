@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100">
+  <defs>
+    <linearGradient id="wall" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#e8f3ee"/>
+      <stop offset="1" stop-color="#f8efd8"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1100" fill="url(#wall)"/>
+  <rect x="90" y="210" width="720" height="680" rx="34" fill="#fff" stroke="#dfe5dc" stroke-width="8"/>
+  <rect x="135" y="280" width="630" height="100" rx="16" fill="#172019"/>
+  <text x="450" y="344" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="46" font-weight="700">CLOTHING WHOLESALE</text>
+  <rect x="180" y="445" width="155" height="320" rx="12" fill="#0f766e"/>
+  <path d="M210 445h95l45 58-37 44-28-26v244h-84V521l-29 26-36-44z" fill="#f9fafb"/>
+  <rect x="385" y="445" width="130" height="320" rx="12" fill="#f4e6bf"/>
+  <path d="M410 445h80l40 54-31 38-23-22v250h-53V515l-24 22-29-38z" fill="#7f1d1d"/>
+  <rect x="565" y="445" width="155" height="320" rx="12" fill="#dbeafe"/>
+  <path d="M600 445h85l40 56-31 40-26-23v247h-65V518l-25 23-31-40z" fill="#1e3a8a"/>
+  <rect x="180" y="820" width="540" height="22" rx="11" fill="#ca8a04"/>
+</svg>

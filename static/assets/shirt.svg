@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700">
+  <rect width="900" height="700" fill="#edf7f4"/>
+  <path d="M330 105h240l115 125-82 90-58-49v310H355V271l-58 49-82-90z" fill="#f8fafc" stroke="#0f766e" stroke-width="14"/>
+  <path d="M392 105c14 58 102 58 116 0" fill="none" stroke="#0f766e" stroke-width="14"/>
+  <path d="M450 170v400" stroke="#dfe5dc" stroke-width="10"/>
+  <circle cx="430" cy="265" r="10" fill="#0f766e"/>
+  <circle cx="430" cy="345" r="10" fill="#0f766e"/>
+  <circle cx="430" cy="425" r="10" fill="#0f766e"/>
+  <text x="450" y="655" text-anchor="middle" fill="#172019" font-family="Arial, sans-serif" font-size="42" font-weight="700">Cotton Shirts</text>
+</svg>

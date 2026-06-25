@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700">
+  <rect width="900" height="700" fill="#eff6ff"/>
+  <path d="M310 100h280l95 116-72 84-60-45v325H347V255l-60 45-72-84z" fill="#1e3a8a"/>
+  <path d="M382 100c15 66 121 66 136 0" fill="none" stroke="#93c5fd" stroke-width="14"/>
+  <path d="M450 172v408" stroke="#93c5fd" stroke-width="10"/>
+  <path d="M350 320h200M350 392h200M350 464h200" stroke="#60a5fa" stroke-width="7" opacity=".8"/>
+  <text x="450" y="650" text-anchor="middle" fill="#172019" font-family="Arial, sans-serif" font-size="42" font-weight="700">Denim Shirts</text>
+</svg>
